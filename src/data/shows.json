@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T03:00:50",
+ "generatedAt": "2026-11-28T23:48:47",
  "source": "official",
  "model": {
   "rows_total": 7803,
@@ -89,158 +89,6 @@
  },
  "shows": [
   {
-   "id": "e5159-1128",
-   "title": "[서울] 2026 조용필 ＆ 위대한탄생 콘서트",
-   "venue": "KSPO DOME",
-   "date": "2026-11-28",
-   "start": "18:00",
-   "runtime": 130,
-   "genre": "대중음악",
-   "audience": "senior",
-   "capacity": 15000,
-   "weather": {
-    "temp": 4.9,
-    "sky": "흐림",
-    "precip": false,
-    "source": "Open-Meteo 예보"
-   },
-   "official": {
-    "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010200&evtSeq=5159",
-    "poster": "https://www.ksponco.or.kr/olympicpark/attachFiles/eventInfo/202609181647014471.jpg",
-    "age": "8세이상",
-    "price": "VIP석 176,000원 R석 165,000원 S석 143,000원 A석 110,000원",
-    "host": "주식회사 위즈덤엔터테인먼트, 주식회사 피앤비엔터테인먼트",
-    "contact": "1544-6399",
-    "time_text": "2026년 11월 27일(금) 오후 7시 2026년 11월 28일(토) 오후 6시 2026년 11월 29일(일) 오후 5시",
-    "runDates": [
-     "2026-11-27",
-     "2026-11-29"
-    ],
-    "moreCount": 0
-   },
-   "reco": {
-    "carArrive": "17:00",
-    "fullAt": null,
-    "busyDay": false
-   },
-   "forecast": {
-    "hours": [
-     {
-      "h": 8,
-      "occ": 21,
-      "hi": 40,
-      "cars": 918,
-      "level": "원활"
-     },
-     {
-      "h": 9,
-      "occ": 25,
-      "hi": 47,
-      "cars": 1105,
-      "level": "원활"
-     },
-     {
-      "h": 10,
-      "occ": 27,
-      "hi": 48,
-      "cars": 1182,
-      "level": "원활"
-     },
-     {
-      "h": 11,
-      "occ": 29,
-      "hi": 50,
-      "cars": 1282,
-      "level": "원활"
-     },
-     {
-      "h": 12,
-      "occ": 31,
-      "hi": 50,
-      "cars": 1344,
-      "level": "원활"
-     },
-     {
-      "h": 13,
-      "occ": 39,
-      "hi": 53,
-      "cars": 1715,
-      "level": "원활"
-     },
-     {
-      "h": 14,
-      "occ": 43,
-      "hi": 56,
-      "cars": 1900,
-      "level": "원활"
-     },
-     {
-      "h": 15,
-      "occ": 44,
-      "hi": 57,
-      "cars": 1917,
-      "level": "원활"
-     },
-     {
-      "h": 16,
-      "occ": 45,
-      "hi": 60,
-      "cars": 1959,
-      "level": "원활"
-     },
-     {
-      "h": 17,
-      "occ": 41,
-      "hi": 54,
-      "cars": 1788,
-      "level": "원활"
-     },
-     {
-      "h": 18,
-      "occ": 33,
-      "hi": 49,
-      "cars": 1442,
-      "level": "원활"
-     },
-     {
-      "h": 19,
-      "occ": 29,
-      "hi": 41,
-      "cars": 1278,
-      "level": "원활"
-     },
-     {
-      "h": 20,
-      "occ": 22,
-      "hi": 36,
-      "cars": 987,
-      "level": "원활"
-     },
-     {
-      "h": 21,
-      "occ": 14,
-      "hi": 22,
-      "cars": 626,
-      "level": "원활"
-     },
-     {
-      "h": 22,
-      "occ": 10,
-      "hi": 14,
-      "cars": 420,
-      "level": "원활"
-     },
-     {
-      "h": 23,
-      "occ": 8,
-      "hi": 14,
-      "cars": 371,
-      "level": "원활"
-     }
-    ]
-   }
-  },
-  {
    "id": "e5159-1129",
    "title": "[서울] 2026 조용필 ＆ 위대한탄생 콘서트",
    "venue": "KSPO DOME",
@@ -251,8 +99,8 @@
    "audience": "senior",
    "capacity": 15000,
    "weather": {
-    "temp": 1.4,
-    "sky": "구름많음",
+    "temp": 1.1,
+    "sky": "맑음",
     "precip": false,
     "source": "Open-Meteo 예보"
    },
@@ -323,222 +171,70 @@
       "h": 14,
       "occ": 48,
       "hi": 56,
-      "cars": 2121,
+      "cars": 2128,
       "level": "원활"
      },
      {
       "h": 15,
-      "occ": 51,
+      "occ": 52,
       "hi": 61,
-      "cars": 2263,
+      "cars": 2274,
       "level": "보통"
      },
      {
       "h": 16,
-      "occ": 54,
+      "occ": 55,
       "hi": 63,
-      "cars": 2391,
+      "cars": 2401,
       "level": "보통"
      },
      {
       "h": 17,
       "occ": 48,
       "hi": 57,
-      "cars": 2109,
+      "cars": 2128,
       "level": "원활"
      },
      {
       "h": 18,
       "occ": 39,
       "hi": 46,
-      "cars": 1700,
+      "cars": 1718,
       "level": "원활"
      },
      {
       "h": 19,
       "occ": 33,
       "hi": 43,
-      "cars": 1443,
+      "cars": 1455,
       "level": "원활"
      },
      {
       "h": 20,
       "occ": 27,
       "hi": 35,
-      "cars": 1189,
+      "cars": 1194,
       "level": "원활"
      },
      {
       "h": 21,
       "occ": 19,
       "hi": 21,
-      "cars": 818,
+      "cars": 823,
       "level": "원활"
      },
      {
       "h": 22,
       "occ": 12,
       "hi": 14,
-      "cars": 532,
+      "cars": 538,
       "level": "원활"
      },
      {
       "h": 23,
       "occ": 11,
       "hi": 14,
-      "cars": 491,
-      "level": "원활"
-     }
-    ]
-   }
-  },
-  {
-   "id": "e5168-1128",
-   "title": "2026 다이나믹 듀오 단독 콘서트 ＂가끔씩 오래 보자＂ - 서울",
-   "venue": "올림픽홀",
-   "date": "2026-11-28",
-   "start": "18:00",
-   "runtime": 150,
-   "genre": "대중음악",
-   "audience": "mz",
-   "capacity": 3000,
-   "weather": {
-    "temp": 4.9,
-    "sky": "흐림",
-    "precip": false,
-    "source": "Open-Meteo 예보"
-   },
-   "official": {
-    "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010200&evtSeq=5168",
-    "poster": "https://www.ksponco.or.kr/olympicpark/attachFiles/eventInfo/202610301649241591.gif",
-    "age": "만 7세이상",
-    "price": "지정석 143,000원",
-    "host": "(주) 씨제이이엔엠",
-    "contact": "1544-1555",
-    "time_text": "2026년 11월 27일(금) 8PM / 2026년 11월 28일(토) 6PM / 2026년 11월 29일(일) 5PM",
-    "runDates": [
-     "2026-11-27",
-     "2026-11-29"
-    ],
-    "moreCount": 0
-   },
-   "reco": {
-    "carArrive": "17:00",
-    "fullAt": null,
-    "busyDay": false
-   },
-   "forecast": {
-    "hours": [
-     {
-      "h": 8,
-      "occ": 21,
-      "hi": 40,
-      "cars": 918,
-      "level": "원활"
-     },
-     {
-      "h": 9,
-      "occ": 25,
-      "hi": 47,
-      "cars": 1105,
-      "level": "원활"
-     },
-     {
-      "h": 10,
-      "occ": 27,
-      "hi": 48,
-      "cars": 1182,
-      "level": "원활"
-     },
-     {
-      "h": 11,
-      "occ": 29,
-      "hi": 50,
-      "cars": 1282,
-      "level": "원활"
-     },
-     {
-      "h": 12,
-      "occ": 31,
-      "hi": 50,
-      "cars": 1344,
-      "level": "원활"
-     },
-     {
-      "h": 13,
-      "occ": 39,
-      "hi": 53,
-      "cars": 1715,
-      "level": "원활"
-     },
-     {
-      "h": 14,
-      "occ": 43,
-      "hi": 56,
-      "cars": 1900,
-      "level": "원활"
-     },
-     {
-      "h": 15,
-      "occ": 44,
-      "hi": 57,
-      "cars": 1917,
-      "level": "원활"
-     },
-     {
-      "h": 16,
-      "occ": 45,
-      "hi": 60,
-      "cars": 1959,
-      "level": "원활"
-     },
-     {
-      "h": 17,
-      "occ": 41,
-      "hi": 54,
-      "cars": 1788,
-      "level": "원활"
-     },
-     {
-      "h": 18,
-      "occ": 33,
-      "hi": 49,
-      "cars": 1442,
-      "level": "원활"
-     },
-     {
-      "h": 19,
-      "occ": 29,
-      "hi": 41,
-      "cars": 1278,
-      "level": "원활"
-     },
-     {
-      "h": 20,
-      "occ": 22,
-      "hi": 36,
-      "cars": 987,
-      "level": "원활"
-     },
-     {
-      "h": 21,
-      "occ": 14,
-      "hi": 22,
-      "cars": 626,
-      "level": "원활"
-     },
-     {
-      "h": 22,
-      "occ": 10,
-      "hi": 14,
-      "cars": 420,
-      "level": "원활"
-     },
-     {
-      "h": 23,
-      "occ": 8,
-      "hi": 14,
-      "cars": 371,
+      "cars": 497,
       "level": "원활"
      }
     ]
@@ -555,8 +251,8 @@
    "audience": "mz",
    "capacity": 3000,
    "weather": {
-    "temp": 1.4,
-    "sky": "구름많음",
+    "temp": 1.1,
+    "sky": "맑음",
     "precip": false,
     "source": "Open-Meteo 예보"
    },
@@ -627,222 +323,70 @@
       "h": 14,
       "occ": 48,
       "hi": 56,
-      "cars": 2121,
+      "cars": 2128,
       "level": "원활"
      },
      {
       "h": 15,
-      "occ": 51,
+      "occ": 52,
       "hi": 61,
-      "cars": 2263,
+      "cars": 2274,
       "level": "보통"
      },
      {
       "h": 16,
-      "occ": 54,
+      "occ": 55,
       "hi": 63,
-      "cars": 2391,
+      "cars": 2401,
       "level": "보통"
      },
      {
       "h": 17,
       "occ": 48,
       "hi": 57,
-      "cars": 2109,
+      "cars": 2128,
       "level": "원활"
      },
      {
       "h": 18,
       "occ": 39,
       "hi": 46,
-      "cars": 1700,
+      "cars": 1718,
       "level": "원활"
      },
      {
       "h": 19,
       "occ": 33,
       "hi": 43,
-      "cars": 1443,
+      "cars": 1455,
       "level": "원활"
      },
      {
       "h": 20,
       "occ": 27,
       "hi": 35,
-      "cars": 1189,
+      "cars": 1194,
       "level": "원활"
      },
      {
       "h": 21,
       "occ": 19,
       "hi": 21,
-      "cars": 818,
+      "cars": 823,
       "level": "원활"
      },
      {
       "h": 22,
       "occ": 12,
       "hi": 14,
-      "cars": 532,
+      "cars": 538,
       "level": "원활"
      },
      {
       "h": 23,
       "occ": 11,
       "hi": 14,
-      "cars": 491,
-      "level": "원활"
-     }
-    ]
-   }
-  },
-  {
-   "id": "e5136-1128",
-   "title": "최현우 30주년 기념 공연 - LEGACY",
-   "venue": "우리금융아트홀",
-   "date": "2026-11-28",
-   "start": "15:00",
-   "runtime": 120,
-   "genre": "마술",
-   "audience": "family",
-   "capacity": 1184,
-   "weather": {
-    "temp": 4.9,
-    "sky": "흐림",
-    "precip": false,
-    "source": "Open-Meteo 예보"
-   },
-   "official": {
-    "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010200&evtSeq=5136",
-    "poster": "https://www.ksponco.or.kr/olympicpark/attachFiles/eventInfo/202610011607581611.jpg",
-    "age": "8세이상 관람가능",
-    "price": "VIP석 110,000원 R석 99,000원 S석 77,000원",
-    "host": "(주)하늘이엔티",
-    "contact": "1688-6675",
-    "time_text": "수목금 19시 30분 / 토 15시, 19시 / 일 14시 (일자별 공연 시간 변동 있으며, 상세페이지 참고 부탁드립니다. )",
-    "runDates": [
-     "2026-11-28",
-     "2027-01-03"
-    ],
-    "moreCount": 24
-   },
-   "reco": {
-    "carArrive": "14:00",
-    "fullAt": null,
-    "busyDay": false
-   },
-   "forecast": {
-    "hours": [
-     {
-      "h": 8,
-      "occ": 21,
-      "hi": 40,
-      "cars": 918,
-      "level": "원활"
-     },
-     {
-      "h": 9,
-      "occ": 25,
-      "hi": 47,
-      "cars": 1105,
-      "level": "원활"
-     },
-     {
-      "h": 10,
-      "occ": 27,
-      "hi": 48,
-      "cars": 1182,
-      "level": "원활"
-     },
-     {
-      "h": 11,
-      "occ": 29,
-      "hi": 50,
-      "cars": 1282,
-      "level": "원활"
-     },
-     {
-      "h": 12,
-      "occ": 31,
-      "hi": 50,
-      "cars": 1344,
-      "level": "원활"
-     },
-     {
-      "h": 13,
-      "occ": 39,
-      "hi": 53,
-      "cars": 1715,
-      "level": "원활"
-     },
-     {
-      "h": 14,
-      "occ": 43,
-      "hi": 56,
-      "cars": 1900,
-      "level": "원활"
-     },
-     {
-      "h": 15,
-      "occ": 44,
-      "hi": 57,
-      "cars": 1917,
-      "level": "원활"
-     },
-     {
-      "h": 16,
-      "occ": 45,
-      "hi": 60,
-      "cars": 1959,
-      "level": "원활"
-     },
-     {
-      "h": 17,
-      "occ": 41,
-      "hi": 54,
-      "cars": 1788,
-      "level": "원활"
-     },
-     {
-      "h": 18,
-      "occ": 33,
-      "hi": 49,
-      "cars": 1442,
-      "level": "원활"
-     },
-     {
-      "h": 19,
-      "occ": 29,
-      "hi": 41,
-      "cars": 1278,
-      "level": "원활"
-     },
-     {
-      "h": 20,
-      "occ": 22,
-      "hi": 36,
-      "cars": 987,
-      "level": "원활"
-     },
-     {
-      "h": 21,
-      "occ": 14,
-      "hi": 22,
-      "cars": 626,
-      "level": "원활"
-     },
-     {
-      "h": 22,
-      "occ": 10,
-      "hi": 14,
-      "cars": 420,
-      "level": "원활"
-     },
-     {
-      "h": 23,
-      "occ": 8,
-      "hi": 14,
-      "cars": 371,
+      "cars": 497,
       "level": "원활"
      }
     ]
@@ -859,8 +403,8 @@
    "audience": "family",
    "capacity": 1184,
    "weather": {
-    "temp": 1.4,
-    "sky": "구름많음",
+    "temp": 1.1,
+    "sky": "맑음",
     "precip": false,
     "source": "Open-Meteo 예보"
    },
@@ -876,7 +420,7 @@
      "2026-11-28",
      "2027-01-03"
     ],
-    "moreCount": 24
+    "moreCount": 23
    },
    "reco": {
     "carArrive": "13:00",
@@ -931,70 +475,70 @@
       "h": 14,
       "occ": 48,
       "hi": 56,
-      "cars": 2121,
+      "cars": 2128,
       "level": "원활"
      },
      {
       "h": 15,
-      "occ": 51,
+      "occ": 52,
       "hi": 61,
-      "cars": 2263,
+      "cars": 2274,
       "level": "보통"
      },
      {
       "h": 16,
-      "occ": 54,
+      "occ": 55,
       "hi": 63,
-      "cars": 2391,
+      "cars": 2401,
       "level": "보통"
      },
      {
       "h": 17,
       "occ": 48,
       "hi": 57,
-      "cars": 2109,
+      "cars": 2128,
       "level": "원활"
      },
      {
       "h": 18,
       "occ": 39,
       "hi": 46,
-      "cars": 1700,
+      "cars": 1718,
       "level": "원활"
      },
      {
       "h": 19,
       "occ": 33,
       "hi": 43,
-      "cars": 1443,
+      "cars": 1455,
       "level": "원활"
      },
      {
       "h": 20,
       "occ": 27,
       "hi": 35,
-      "cars": 1189,
+      "cars": 1194,
       "level": "원활"
      },
      {
       "h": 21,
       "occ": 19,
       "hi": 21,
-      "cars": 818,
+      "cars": 823,
       "level": "원활"
      },
      {
       "h": 22,
       "occ": 12,
       "hi": 14,
-      "cars": 532,
+      "cars": 538,
       "level": "원활"
      },
      {
       "h": 23,
       "occ": 11,
       "hi": 14,
-      "cars": 491,
+      "cars": 497,
       "level": "원활"
      }
     ]
@@ -1011,7 +555,159 @@
    "audience": "family",
    "capacity": 1184,
    "weather": {
-    "temp": 5.9,
+    "temp": 6.9,
+    "sky": "흐림",
+    "precip": false,
+    "source": "Open-Meteo 예보"
+   },
+   "official": {
+    "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010200&evtSeq=5136",
+    "poster": "https://www.ksponco.or.kr/olympicpark/attachFiles/eventInfo/202610011607581611.jpg",
+    "age": "8세이상 관람가능",
+    "price": "VIP석 110,000원 R석 99,000원 S석 77,000원",
+    "host": "(주)하늘이엔티",
+    "contact": "1688-6675",
+    "time_text": "수목금 19시 30분 / 토 15시, 19시 / 일 14시 (일자별 공연 시간 변동 있으며, 상세페이지 참고 부탁드립니다. )",
+    "runDates": [
+     "2026-11-28",
+     "2027-01-03"
+    ],
+    "moreCount": 23
+   },
+   "reco": {
+    "carArrive": "18:00",
+    "fullAt": null,
+    "busyDay": false
+   },
+   "forecast": {
+    "hours": [
+     {
+      "h": 8,
+      "occ": 43,
+      "hi": 48,
+      "cars": 1890,
+      "level": "원활"
+     },
+     {
+      "h": 9,
+      "occ": 50,
+      "hi": 57,
+      "cars": 2211,
+      "level": "보통"
+     },
+     {
+      "h": 10,
+      "occ": 52,
+      "hi": 59,
+      "cars": 2287,
+      "level": "보통"
+     },
+     {
+      "h": 11,
+      "occ": 50,
+      "hi": 56,
+      "cars": 2181,
+      "level": "보통"
+     },
+     {
+      "h": 12,
+      "occ": 49,
+      "hi": 55,
+      "cars": 2154,
+      "level": "원활"
+     },
+     {
+      "h": 13,
+      "occ": 51,
+      "hi": 55,
+      "cars": 2254,
+      "level": "보통"
+     },
+     {
+      "h": 14,
+      "occ": 52,
+      "hi": 55,
+      "cars": 2282,
+      "level": "보통"
+     },
+     {
+      "h": 15,
+      "occ": 51,
+      "hi": 55,
+      "cars": 2256,
+      "level": "보통"
+     },
+     {
+      "h": 16,
+      "occ": 49,
+      "hi": 53,
+      "cars": 2139,
+      "level": "원활"
+     },
+     {
+      "h": 17,
+      "occ": 41,
+      "hi": 43,
+      "cars": 1810,
+      "level": "원활"
+     },
+     {
+      "h": 18,
+      "occ": 32,
+      "hi": 35,
+      "cars": 1416,
+      "level": "원활"
+     },
+     {
+      "h": 19,
+      "occ": 28,
+      "hi": 33,
+      "cars": 1248,
+      "level": "원활"
+     },
+     {
+      "h": 20,
+      "occ": 24,
+      "hi": 32,
+      "cars": 1054,
+      "level": "원활"
+     },
+     {
+      "h": 21,
+      "occ": 17,
+      "hi": 24,
+      "cars": 741,
+      "level": "원활"
+     },
+     {
+      "h": 22,
+      "occ": 12,
+      "hi": 17,
+      "cars": 530,
+      "level": "원활"
+     },
+     {
+      "h": 23,
+      "occ": 11,
+      "hi": 12,
+      "cars": 468,
+      "level": "원활"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5136-1203",
+   "title": "최현우 30주년 기념 공연 - LEGACY",
+   "venue": "우리금융아트홀",
+   "date": "2026-12-03",
+   "start": "19:30",
+   "runtime": 120,
+   "genre": "마술",
+   "audience": "family",
+   "capacity": 1184,
+   "weather": {
+    "temp": 9.5,
     "sky": "비",
     "precip": true,
     "source": "Open-Meteo 예보"
@@ -1028,7 +724,7 @@
      "2026-11-28",
      "2027-01-03"
     ],
-    "moreCount": 24
+    "moreCount": 23
    },
    "reco": {
     "carArrive": "18:00",
@@ -1039,114 +735,114 @@
     "hours": [
      {
       "h": 8,
-      "occ": 42,
+      "occ": 41,
       "hi": 46,
-      "cars": 1843,
+      "cars": 1811,
       "level": "원활"
      },
      {
       "h": 9,
-      "occ": 49,
+      "occ": 48,
       "hi": 55,
-      "cars": 2153,
+      "cars": 2104,
       "level": "원활"
      },
      {
       "h": 10,
-      "occ": 50,
+      "occ": 49,
       "hi": 56,
-      "cars": 2199,
-      "level": "보통"
+      "cars": 2154,
+      "level": "원활"
      },
      {
       "h": 11,
-      "occ": 48,
+      "occ": 46,
       "hi": 52,
-      "cars": 2102,
+      "cars": 2038,
       "level": "원활"
      },
      {
       "h": 12,
-      "occ": 48,
-      "hi": 50,
-      "cars": 2093,
+      "occ": 46,
+      "hi": 51,
+      "cars": 2041,
       "level": "원활"
      },
      {
       "h": 13,
-      "occ": 49,
+      "occ": 48,
       "hi": 51,
-      "cars": 2159,
+      "cars": 2116,
       "level": "원활"
      },
      {
       "h": 14,
-      "occ": 50,
+      "occ": 49,
       "hi": 51,
-      "cars": 2194,
-      "level": "보통"
+      "cars": 2157,
+      "level": "원활"
      },
      {
       "h": 15,
       "occ": 50,
       "hi": 51,
-      "cars": 2214,
+      "cars": 2179,
       "level": "보통"
      },
      {
       "h": 16,
       "occ": 48,
-      "hi": 49,
-      "cars": 2129,
+      "hi": 50,
+      "cars": 2123,
       "level": "원활"
      },
      {
       "h": 17,
       "occ": 41,
-      "hi": 41,
-      "cars": 1809,
+      "hi": 42,
+      "cars": 1818,
       "level": "원활"
      },
      {
       "h": 18,
       "occ": 32,
-      "hi": 34,
-      "cars": 1397,
+      "hi": 36,
+      "cars": 1402,
       "level": "원활"
      },
      {
       "h": 19,
       "occ": 28,
-      "hi": 34,
-      "cars": 1225,
+      "hi": 35,
+      "cars": 1227,
       "level": "원활"
      },
      {
       "h": 20,
       "occ": 23,
-      "hi": 32,
-      "cars": 1024,
+      "hi": 34,
+      "cars": 1028,
       "level": "원활"
      },
      {
       "h": 21,
       "occ": 17,
-      "hi": 25,
-      "cars": 761,
+      "hi": 26,
+      "cars": 748,
       "level": "원활"
      },
      {
       "h": 22,
-      "occ": 12,
+      "occ": 11,
       "hi": 17,
-      "cars": 509,
+      "cars": 468,
       "level": "원활"
      },
      {
       "h": 23,
-      "occ": 10,
-      "hi": 12,
-      "cars": 453,
+      "occ": 9,
+      "hi": 13,
+      "cars": 397,
       "level": "원활"
      }
     ]
@@ -1163,7 +859,7 @@
    "audience": "senior",
    "capacity": 15000,
    "weather": {
-    "temp": 9.8,
+    "temp": 6.2,
     "sky": "흐림",
     "precip": false,
     "source": "Open-Meteo 예보"
@@ -1193,112 +889,112 @@
       "h": 8,
       "occ": 22,
       "hi": 44,
-      "cars": 982,
+      "cars": 984,
       "level": "원활"
      },
      {
       "h": 9,
-      "occ": 27,
+      "occ": 26,
       "hi": 53,
-      "cars": 1182,
+      "cars": 1164,
       "level": "원활"
      },
      {
       "h": 10,
-      "occ": 29,
+      "occ": 28,
       "hi": 54,
-      "cars": 1265,
+      "cars": 1244,
       "level": "원활"
      },
      {
       "h": 11,
       "occ": 27,
       "hi": 52,
-      "cars": 1192,
+      "cars": 1189,
       "level": "원활"
      },
      {
       "h": 12,
       "occ": 27,
       "hi": 51,
-      "cars": 1182,
+      "cars": 1169,
       "level": "원활"
      },
      {
       "h": 13,
       "occ": 28,
       "hi": 52,
-      "cars": 1237,
+      "cars": 1224,
       "level": "원활"
      },
      {
       "h": 14,
       "occ": 30,
       "hi": 53,
-      "cars": 1320,
+      "cars": 1299,
       "level": "원활"
      },
      {
       "h": 15,
       "occ": 31,
       "hi": 53,
-      "cars": 1378,
+      "cars": 1358,
       "level": "원활"
      },
      {
       "h": 16,
-      "occ": 34,
+      "occ": 33,
       "hi": 53,
-      "cars": 1481,
+      "cars": 1460,
       "level": "원활"
      },
      {
       "h": 17,
       "occ": 37,
       "hi": 53,
-      "cars": 1618,
+      "cars": 1611,
       "level": "원활"
      },
      {
       "h": 18,
       "occ": 33,
       "hi": 52,
-      "cars": 1448,
+      "cars": 1445,
       "level": "원활"
      },
      {
       "h": 19,
       "occ": 32,
       "hi": 49,
-      "cars": 1428,
+      "cars": 1420,
       "level": "원활"
      },
      {
       "h": 20,
       "occ": 30,
       "hi": 45,
-      "cars": 1311,
+      "cars": 1303,
       "level": "원활"
      },
      {
       "h": 21,
       "occ": 22,
       "hi": 38,
-      "cars": 952,
+      "cars": 950,
       "level": "원활"
      },
      {
       "h": 22,
       "occ": 16,
       "hi": 26,
-      "cars": 691,
+      "cars": 695,
       "level": "원활"
      },
      {
       "h": 23,
       "occ": 12,
       "hi": 19,
-      "cars": 506,
+      "cars": 510,
       "level": "원활"
      }
     ]
@@ -1315,7 +1011,7 @@
    "audience": "senior",
    "capacity": 15000,
    "weather": {
-    "temp": 11.6,
+    "temp": 9.1,
     "sky": "비",
     "precip": true,
     "source": "Open-Meteo 예보"
@@ -1343,114 +1039,114 @@
     "hours": [
      {
       "h": 8,
-      "occ": 22,
+      "occ": 23,
       "hi": 37,
-      "cars": 975,
+      "cars": 993,
       "level": "원활"
      },
      {
       "h": 9,
       "occ": 27,
       "hi": 43,
-      "cars": 1177,
+      "cars": 1199,
       "level": "원활"
      },
      {
       "h": 10,
-      "occ": 29,
+      "occ": 30,
       "hi": 44,
-      "cars": 1297,
+      "cars": 1317,
       "level": "원활"
      },
      {
       "h": 11,
-      "occ": 29,
+      "occ": 30,
       "hi": 46,
-      "cars": 1285,
+      "cars": 1312,
       "level": "원활"
      },
      {
       "h": 12,
-      "occ": 30,
+      "occ": 31,
       "hi": 46,
-      "cars": 1340,
+      "cars": 1367,
       "level": "원활"
      },
      {
       "h": 13,
       "occ": 34,
       "hi": 47,
-      "cars": 1485,
+      "cars": 1512,
       "level": "원활"
      },
      {
       "h": 14,
-      "occ": 40,
+      "occ": 41,
       "hi": 50,
-      "cars": 1767,
+      "cars": 1794,
       "level": "원활"
      },
      {
       "h": 15,
-      "occ": 40,
+      "occ": 41,
       "hi": 50,
-      "cars": 1773,
+      "cars": 1800,
       "level": "원활"
      },
      {
       "h": 16,
-      "occ": 41,
+      "occ": 42,
       "hi": 50,
-      "cars": 1816,
+      "cars": 1836,
       "level": "원활"
      },
      {
       "h": 17,
       "occ": 37,
       "hi": 48,
-      "cars": 1617,
+      "cars": 1636,
       "level": "원활"
      },
      {
       "h": 18,
       "occ": 33,
       "hi": 47,
-      "cars": 1433,
+      "cars": 1455,
       "level": "원활"
      },
      {
       "h": 19,
       "occ": 30,
       "hi": 44,
-      "cars": 1303,
+      "cars": 1326,
       "level": "원활"
      },
      {
       "h": 20,
       "occ": 24,
       "hi": 35,
-      "cars": 1050,
+      "cars": 1073,
       "level": "원활"
      },
      {
       "h": 21,
-      "occ": 14,
+      "occ": 15,
       "hi": 23,
-      "cars": 636,
+      "cars": 657,
       "level": "원활"
      },
      {
       "h": 22,
       "occ": 10,
       "hi": 15,
-      "cars": 431,
+      "cars": 451,
       "level": "원활"
      },
      {
       "h": 23,
       "occ": 9,
       "hi": 15,
-      "cars": 391,
+      "cars": 411,
       "level": "원활"
      }
     ]
@@ -1467,7 +1163,7 @@
    "audience": "senior",
    "capacity": 15000,
    "weather": {
-    "temp": 9.6,
+    "temp": 10.0,
     "sky": "비",
     "precip": true,
     "source": "Open-Meteo 예보"
@@ -1497,56 +1193,56 @@
       "h": 8,
       "occ": 19,
       "hi": 35,
-      "cars": 817,
+      "cars": 819,
       "level": "원활"
      },
      {
       "h": 9,
       "occ": 22,
       "hi": 41,
-      "cars": 977,
+      "cars": 979,
       "level": "원활"
      },
      {
       "h": 10,
       "occ": 26,
       "hi": 42,
-      "cars": 1126,
+      "cars": 1128,
       "level": "원활"
      },
      {
       "h": 11,
       "occ": 26,
       "hi": 44,
-      "cars": 1147,
+      "cars": 1149,
       "level": "원활"
      },
      {
       "h": 12,
       "occ": 28,
       "hi": 44,
-      "cars": 1218,
+      "cars": 1220,
       "level": "원활"
      },
      {
       "h": 13,
       "occ": 32,
       "hi": 45,
-      "cars": 1388,
+      "cars": 1390,
       "level": "원활"
      },
      {
       "h": 14,
       "occ": 38,
       "hi": 49,
-      "cars": 1680,
+      "cars": 1682,
       "level": "원활"
      },
      {
       "h": 15,
       "occ": 39,
       "hi": 50,
-      "cars": 1697,
+      "cars": 1699,
       "level": "원활"
      },
      {
@@ -1581,28 +1277,28 @@
       "h": 20,
       "occ": 23,
       "hi": 33,
-      "cars": 1009,
+      "cars": 1011,
       "level": "원활"
      },
      {
       "h": 21,
       "occ": 14,
       "hi": 22,
-      "cars": 616,
+      "cars": 618,
       "level": "원활"
      },
      {
       "h": 22,
       "occ": 10,
       "hi": 15,
-      "cars": 436,
+      "cars": 438,
       "level": "원활"
      },
      {
       "h": 23,
       "occ": 9,
       "hi": 15,
-      "cars": 404,
+      "cars": 406,
       "level": "원활"
      }
     ]
@@ -1619,7 +1315,7 @@
    "audience": "mz",
    "capacity": 3000,
    "weather": {
-    "temp": 11.6,
+    "temp": 9.1,
     "sky": "비",
     "precip": true,
     "source": "Open-Meteo 예보"
@@ -1647,114 +1343,114 @@
     "hours": [
      {
       "h": 8,
-      "occ": 22,
+      "occ": 23,
       "hi": 37,
-      "cars": 975,
+      "cars": 993,
       "level": "원활"
      },
      {
       "h": 9,
       "occ": 27,
       "hi": 43,
-      "cars": 1177,
+      "cars": 1199,
       "level": "원활"
      },
      {
       "h": 10,
-      "occ": 29,
+      "occ": 30,
       "hi": 44,
-      "cars": 1297,
+      "cars": 1317,
       "level": "원활"
      },
      {
       "h": 11,
-      "occ": 29,
+      "occ": 30,
       "hi": 46,
-      "cars": 1285,
+      "cars": 1312,
       "level": "원활"
      },
      {
       "h": 12,
-      "occ": 30,
+      "occ": 31,
       "hi": 46,
-      "cars": 1340,
+      "cars": 1367,
       "level": "원활"
      },
      {
       "h": 13,
       "occ": 34,
       "hi": 47,
-      "cars": 1485,
+      "cars": 1512,
       "level": "원활"
      },
      {
       "h": 14,
-      "occ": 40,
+      "occ": 41,
       "hi": 50,
-      "cars": 1767,
+      "cars": 1794,
       "level": "원활"
      },
      {
       "h": 15,
-      "occ": 40,
+      "occ": 41,
       "hi": 50,
-      "cars": 1773,
+      "cars": 1800,
       "level": "원활"
      },
      {
       "h": 16,
-      "occ": 41,
+      "occ": 42,
       "hi": 50,
-      "cars": 1816,
+      "cars": 1836,
       "level": "원활"
      },
      {
       "h": 17,
       "occ": 37,
       "hi": 48,
-      "cars": 1617,
+      "cars": 1636,
       "level": "원활"
      },
      {
       "h": 18,
       "occ": 33,
       "hi": 47,
-      "cars": 1433,
+      "cars": 1455,
       "level": "원활"
      },
      {
       "h": 19,
       "occ": 30,
       "hi": 44,
-      "cars": 1303,
+      "cars": 1326,
       "level": "원활"
      },
      {
       "h": 20,
       "occ": 24,
       "hi": 35,
-      "cars": 1050,
+      "cars": 1073,
       "level": "원활"
      },
      {
       "h": 21,
-      "occ": 14,
+      "occ": 15,
       "hi": 23,
-      "cars": 636,
+      "cars": 657,
       "level": "원활"
      },
      {
       "h": 22,
       "occ": 10,
       "hi": 15,
-      "cars": 431,
+      "cars": 451,
       "level": "원활"
      },
      {
       "h": 23,
       "occ": 9,
       "hi": 15,
-      "cars": 391,
+      "cars": 411,
       "level": "원활"
      }
     ]
@@ -1771,7 +1467,7 @@
    "audience": "mz",
    "capacity": 3000,
    "weather": {
-    "temp": 9.6,
+    "temp": 10.0,
     "sky": "비",
     "precip": true,
     "source": "Open-Meteo 예보"
@@ -1801,56 +1497,56 @@
       "h": 8,
       "occ": 19,
       "hi": 35,
-      "cars": 817,
+      "cars": 819,
       "level": "원활"
      },
      {
       "h": 9,
       "occ": 22,
       "hi": 41,
-      "cars": 977,
+      "cars": 979,
       "level": "원활"
      },
      {
       "h": 10,
       "occ": 26,
       "hi": 42,
-      "cars": 1126,
+      "cars": 1128,
       "level": "원활"
      },
      {
       "h": 11,
       "occ": 26,
       "hi": 44,
-      "cars": 1147,
+      "cars": 1149,
       "level": "원활"
      },
      {
       "h": 12,
       "occ": 28,
       "hi": 44,
-      "cars": 1218,
+      "cars": 1220,
       "level": "원활"
      },
      {
       "h": 13,
       "occ": 32,
       "hi": 45,
-      "cars": 1388,
+      "cars": 1390,
       "level": "원활"
      },
      {
       "h": 14,
       "occ": 38,
       "hi": 49,
-      "cars": 1680,
+      "cars": 1682,
       "level": "원활"
      },
      {
       "h": 15,
       "occ": 39,
       "hi": 50,
-      "cars": 1697,
+      "cars": 1699,
       "level": "원활"
      },
      {
@@ -1885,28 +1581,28 @@
       "h": 20,
       "occ": 23,
       "hi": 33,
-      "cars": 1009,
+      "cars": 1011,
       "level": "원활"
      },
      {
       "h": 21,
       "occ": 14,
       "hi": 22,
-      "cars": 616,
+      "cars": 618,
       "level": "원활"
      },
      {
       "h": 22,
       "occ": 10,
       "hi": 15,
-      "cars": 436,
+      "cars": 438,
       "level": "원활"
      },
      {
       "h": 23,
       "occ": 9,
       "hi": 15,
-      "cars": 404,
+      "cars": 406,
       "level": "원활"
      }
     ]
@@ -1923,9 +1619,9 @@
    "audience": "senior",
    "capacity": 3000,
    "weather": {
-    "temp": 1.7,
-    "sky": "흐림",
-    "precip": false,
+    "temp": 5.8,
+    "sky": "비",
+    "precip": true,
     "source": "Open-Meteo 예보"
    },
    "official": {
@@ -1952,113 +1648,113 @@
      {
       "h": 8,
       "occ": 43,
-      "hi": 49,
-      "cars": 1906,
+      "hi": 46,
+      "cars": 1870,
       "level": "원활"
      },
      {
       "h": 9,
-      "occ": 51,
-      "hi": 58,
-      "cars": 2227,
-      "level": "보통"
+      "occ": 49,
+      "hi": 55,
+      "cars": 2162,
+      "level": "원활"
      },
      {
       "h": 10,
-      "occ": 52,
-      "hi": 59,
-      "cars": 2303,
+      "occ": 50,
+      "hi": 56,
+      "cars": 2219,
       "level": "보통"
      },
      {
       "h": 11,
-      "occ": 49,
-      "hi": 58,
-      "cars": 2172,
+      "occ": 48,
+      "hi": 54,
+      "cars": 2126,
       "level": "원활"
      },
      {
       "h": 12,
-      "occ": 49,
-      "hi": 59,
-      "cars": 2147,
+      "occ": 48,
+      "hi": 54,
+      "cars": 2128,
       "level": "원활"
      },
      {
       "h": 13,
-      "occ": 51,
-      "hi": 59,
-      "cars": 2248,
+      "occ": 50,
+      "hi": 55,
+      "cars": 2208,
       "level": "보통"
      },
      {
       "h": 14,
       "occ": 51,
-      "hi": 60,
-      "cars": 2265,
+      "hi": 55,
+      "cars": 2236,
       "level": "보통"
      },
      {
       "h": 15,
       "occ": 51,
-      "hi": 59,
-      "cars": 2261,
+      "hi": 55,
+      "cars": 2258,
       "level": "보통"
      },
      {
       "h": 16,
-      "occ": 49,
-      "hi": 58,
-      "cars": 2142,
-      "level": "원활"
+      "occ": 50,
+      "hi": 53,
+      "cars": 2200,
+      "level": "보통"
      },
      {
       "h": 17,
-      "occ": 42,
-      "hi": 48,
-      "cars": 1841,
+      "occ": 43,
+      "hi": 46,
+      "cars": 1899,
       "level": "원활"
      },
      {
       "h": 18,
-      "occ": 33,
-      "hi": 39,
-      "cars": 1474,
+      "occ": 34,
+      "hi": 38,
+      "cars": 1494,
       "level": "원활"
      },
      {
       "h": 19,
-      "occ": 30,
+      "occ": 31,
       "hi": 37,
-      "cars": 1340,
+      "cars": 1343,
       "level": "원활"
      },
      {
       "h": 20,
       "occ": 26,
       "hi": 35,
-      "cars": 1128,
+      "cars": 1129,
       "level": "원활"
      },
      {
       "h": 21,
-      "occ": 18,
+      "occ": 19,
       "hi": 26,
-      "cars": 787,
+      "cars": 835,
       "level": "원활"
      },
      {
       "h": 22,
       "occ": 12,
       "hi": 17,
-      "cars": 533,
+      "cars": 518,
       "level": "원활"
      },
      {
       "h": 23,
-      "occ": 11,
+      "occ": 10,
       "hi": 12,
-      "cars": 466,
+      "cars": 450,
       "level": "원활"
      }
     ]
@@ -2075,9 +1771,9 @@
    "audience": "senior",
    "capacity": 3000,
    "weather": {
-    "temp": 5.2,
-    "sky": "비",
-    "precip": true,
+    "temp": 3.3,
+    "sky": "맑음",
+    "precip": false,
     "source": "Open-Meteo 예보"
    },
    "official": {
@@ -2103,114 +1799,114 @@
     "hours": [
      {
       "h": 8,
-      "occ": 23,
-      "hi": 37,
-      "cars": 1008,
+      "occ": 21,
+      "hi": 40,
+      "cars": 912,
       "level": "원활"
      },
      {
       "h": 9,
-      "occ": 27,
-      "hi": 43,
-      "cars": 1189,
+      "occ": 24,
+      "hi": 47,
+      "cars": 1065,
       "level": "원활"
      },
      {
       "h": 10,
-      "occ": 29,
-      "hi": 44,
-      "cars": 1275,
+      "occ": 27,
+      "hi": 48,
+      "cars": 1189,
       "level": "원활"
      },
      {
       "h": 11,
-      "occ": 30,
-      "hi": 46,
-      "cars": 1313,
+      "occ": 28,
+      "hi": 50,
+      "cars": 1227,
       "level": "원활"
      },
      {
       "h": 12,
-      "occ": 29,
-      "hi": 46,
-      "cars": 1289,
+      "occ": 27,
+      "hi": 50,
+      "cars": 1175,
       "level": "원활"
      },
      {
       "h": 13,
-      "occ": 32,
-      "hi": 47,
-      "cars": 1415,
+      "occ": 29,
+      "hi": 51,
+      "cars": 1289,
       "level": "원활"
      },
      {
       "h": 14,
-      "occ": 36,
-      "hi": 49,
-      "cars": 1569,
+      "occ": 34,
+      "hi": 54,
+      "cars": 1516,
       "level": "원활"
      },
      {
       "h": 15,
-      "occ": 41,
-      "hi": 50,
-      "cars": 1817,
+      "occ": 42,
+      "hi": 55,
+      "cars": 1868,
       "level": "원활"
      },
      {
       "h": 16,
       "occ": 41,
-      "hi": 49,
-      "cars": 1783,
+      "hi": 55,
+      "cars": 1818,
       "level": "원활"
      },
      {
       "h": 17,
-      "occ": 38,
-      "hi": 48,
-      "cars": 1658,
+      "occ": 37,
+      "hi": 52,
+      "cars": 1614,
       "level": "원활"
      },
      {
       "h": 18,
-      "occ": 33,
-      "hi": 47,
-      "cars": 1437,
+      "occ": 31,
+      "hi": 49,
+      "cars": 1344,
       "level": "원활"
      },
      {
       "h": 19,
-      "occ": 31,
+      "occ": 30,
       "hi": 45,
-      "cars": 1367,
+      "cars": 1304,
       "level": "원활"
      },
      {
       "h": 20,
-      "occ": 26,
-      "hi": 40,
-      "cars": 1127,
+      "occ": 24,
+      "hi": 39,
+      "cars": 1057,
       "level": "원활"
      },
      {
       "h": 21,
-      "occ": 15,
-      "hi": 23,
-      "cars": 668,
+      "occ": 14,
+      "hi": 22,
+      "cars": 605,
       "level": "원활"
      },
      {
       "h": 22,
-      "occ": 11,
-      "hi": 15,
-      "cars": 462,
+      "occ": 9,
+      "hi": 14,
+      "cars": 406,
       "level": "원활"
      },
      {
       "h": 23,
-      "occ": 10,
-      "hi": 15,
-      "cars": 429,
+      "occ": 9,
+      "hi": 14,
+      "cars": 399,
       "level": "원활"
      }
     ]
@@ -2227,9 +1923,9 @@
    "audience": "senior",
    "capacity": 3000,
    "weather": {
-    "temp": 2.3,
-    "sky": "눈",
-    "precip": true,
+    "temp": 1.3,
+    "sky": "흐림",
+    "precip": false,
     "source": "Open-Meteo 예보"
    },
    "official": {
@@ -2256,113 +1952,113 @@
      {
       "h": 8,
       "occ": 19,
-      "hi": 35,
-      "cars": 839,
+      "hi": 39,
+      "cars": 847,
       "level": "원활"
      },
      {
       "h": 9,
       "occ": 22,
-      "hi": 41,
+      "hi": 45,
       "cars": 981,
       "level": "원활"
      },
      {
       "h": 10,
-      "occ": 25,
-      "hi": 42,
-      "cars": 1118,
+      "occ": 26,
+      "hi": 46,
+      "cars": 1150,
       "level": "원활"
      },
      {
       "h": 11,
-      "occ": 26,
-      "hi": 44,
-      "cars": 1124,
+      "occ": 27,
+      "hi": 48,
+      "cars": 1203,
       "level": "원활"
      },
      {
       "h": 12,
-      "occ": 27,
-      "hi": 44,
-      "cars": 1191,
+      "occ": 29,
+      "hi": 49,
+      "cars": 1269,
       "level": "원활"
      },
      {
       "h": 13,
-      "occ": 31,
-      "hi": 45,
-      "cars": 1359,
+      "occ": 35,
+      "hi": 50,
+      "cars": 1533,
       "level": "원활"
      },
      {
       "h": 14,
-      "occ": 38,
-      "hi": 48,
-      "cars": 1680,
+      "occ": 46,
+      "hi": 54,
+      "cars": 2008,
       "level": "원활"
      },
      {
       "h": 15,
-      "occ": 39,
-      "hi": 50,
-      "cars": 1714,
+      "occ": 47,
+      "hi": 55,
+      "cars": 2070,
       "level": "원활"
      },
      {
       "h": 16,
-      "occ": 40,
-      "hi": 48,
-      "cars": 1768,
+      "occ": 46,
+      "hi": 55,
+      "cars": 2033,
       "level": "원활"
      },
      {
       "h": 17,
-      "occ": 36,
-      "hi": 47,
-      "cars": 1580,
+      "occ": 40,
+      "hi": 52,
+      "cars": 1781,
       "level": "원활"
      },
      {
       "h": 18,
-      "occ": 33,
-      "hi": 46,
-      "cars": 1458,
+      "occ": 35,
+      "hi": 49,
+      "cars": 1546,
       "level": "원활"
      },
      {
       "h": 19,
-      "occ": 31,
-      "hi": 42,
-      "cars": 1358,
+      "occ": 32,
+      "hi": 44,
+      "cars": 1402,
       "level": "원활"
      },
      {
       "h": 20,
-      "occ": 24,
+      "occ": 25,
       "hi": 33,
-      "cars": 1062,
+      "cars": 1109,
       "level": "원활"
      },
      {
       "h": 21,
-      "occ": 15,
-      "hi": 22,
-      "cars": 660,
+      "occ": 16,
+      "hi": 21,
+      "cars": 689,
       "level": "원활"
      },
      {
       "h": 22,
-      "occ": 11,
-      "hi": 15,
-      "cars": 476,
+      "occ": 12,
+      "hi": 14,
+      "cars": 523,
       "level": "원활"
      },
      {
       "h": 23,
-      "occ": 10,
-      "hi": 15,
-      "cars": 441,
+      "occ": 11,
+      "hi": 14,
+      "cars": 497,
       "level": "원활"
      }
     ]
@@ -2379,9 +2075,9 @@
    "audience": "mz",
    "capacity": 15000,
    "weather": {
-    "temp": 5.2,
-    "sky": "비",
-    "precip": true,
+    "temp": 3.3,
+    "sky": "맑음",
+    "precip": false,
     "source": "Open-Meteo 예보"
    },
    "official": {
@@ -2407,114 +2103,114 @@
     "hours": [
      {
       "h": 8,
-      "occ": 23,
-      "hi": 37,
-      "cars": 1008,
+      "occ": 21,
+      "hi": 40,
+      "cars": 912,
       "level": "원활"
      },
      {
       "h": 9,
-      "occ": 27,
-      "hi": 43,
-      "cars": 1189,
+      "occ": 24,
+      "hi": 47,
+      "cars": 1065,
       "level": "원활"
      },
      {
       "h": 10,
-      "occ": 29,
-      "hi": 44,
-      "cars": 1275,
+      "occ": 27,
+      "hi": 48,
+      "cars": 1189,
       "level": "원활"
      },
      {
       "h": 11,
-      "occ": 30,
-      "hi": 46,
-      "cars": 1313,
+      "occ": 28,
+      "hi": 50,
+      "cars": 1227,
       "level": "원활"
      },
      {
       "h": 12,
-      "occ": 29,
-      "hi": 46,
-      "cars": 1289,
+      "occ": 27,
+      "hi": 50,
+      "cars": 1175,
       "level": "원활"
      },
      {
       "h": 13,
-      "occ": 32,
-      "hi": 47,
-      "cars": 1415,
+      "occ": 29,
+      "hi": 51,
+      "cars": 1289,
       "level": "원활"
      },
      {
       "h": 14,
-      "occ": 36,
-      "hi": 49,
-      "cars": 1569,
+      "occ": 34,
+      "hi": 54,
+      "cars": 1516,
       "level": "원활"
      },
      {
       "h": 15,
-      "occ": 41,
-      "hi": 50,
-      "cars": 1817,
+      "occ": 42,
+      "hi": 55,
+      "cars": 1868,
       "level": "원활"
      },
      {
       "h": 16,
       "occ": 41,
-      "hi": 49,
-      "cars": 1783,
+      "hi": 55,
+      "cars": 1818,
       "level": "원활"
      },
      {
       "h": 17,
-      "occ": 38,
-      "hi": 48,
-      "cars": 1658,
+      "occ": 37,
+      "hi": 52,
+      "cars": 1614,
       "level": "원활"
      },
      {
       "h": 18,
-      "occ": 33,
-      "hi": 47,
-      "cars": 1437,
+      "occ": 31,
+      "hi": 49,
+      "cars": 1344,
       "level": "원활"
      },
      {
       "h": 19,
-      "occ": 31,
+      "occ": 30,
       "hi": 45,
-      "cars": 1367,
+      "cars": 1304,
       "level": "원활"
      },
      {
       "h": 20,
-      "occ": 26,
-      "hi": 40,
-      "cars": 1127,
+      "occ": 24,
+      "hi": 39,
+      "cars": 1057,
       "level": "원활"
      },
      {
       "h": 21,
-      "occ": 15,
-      "hi": 23,
-      "cars": 668,
+      "occ": 14,
+      "hi": 22,
+      "cars": 605,
       "level": "원활"
      },
      {
       "h": 22,
-      "occ": 11,
-      "hi": 15,
-      "cars": 462,
+      "occ": 9,
+      "hi": 14,
+      "cars": 406,
       "level": "원활"
      },
      {
       "h": 23,
-      "occ": 10,
-      "hi": 15,
-      "cars": 429,
+      "occ": 9,
+      "hi": 14,
+      "cars": 399,
       "level": "원활"
      }
     ]
@@ -2531,9 +2227,9 @@
    "audience": "mz",
    "capacity": 15000,
    "weather": {
-    "temp": 2.3,
-    "sky": "눈",
-    "precip": true,
+    "temp": 1.3,
+    "sky": "흐림",
+    "precip": false,
     "source": "Open-Meteo 예보"
    },
    "official": {
@@ -2560,113 +2256,113 @@
      {
       "h": 8,
       "occ": 19,
-      "hi": 35,
-      "cars": 839,
+      "hi": 39,
+      "cars": 847,
       "level": "원활"
      },
      {
       "h": 9,
       "occ": 22,
-      "hi": 41,
+      "hi": 45,
       "cars": 981,
       "level": "원활"
      },
      {
       "h": 10,
-      "occ": 25,
-      "hi": 42,
-      "cars": 1118,
+      "occ": 26,
+      "hi": 46,
+      "cars": 1150,
       "level": "원활"
      },
      {
       "h": 11,
-      "occ": 26,
-      "hi": 44,
-      "cars": 1124,
+      "occ": 27,
+      "hi": 48,
+      "cars": 1203,
       "level": "원활"
      },
      {
       "h": 12,
-      "occ": 27,
-      "hi": 44,
-      "cars": 1191,
+      "occ": 29,
+      "hi": 49,
+      "cars": 1269,
       "level": "원활"
      },
      {
       "h": 13,
-      "occ": 31,
-      "hi": 45,
-      "cars": 1359,
+      "occ": 35,
+      "hi": 50,
+      "cars": 1533,
       "level": "원활"
      },
      {
       "h": 14,
-      "occ": 38,
-      "hi": 48,
-      "cars": 1680,
+      "occ": 46,
+      "hi": 54,
+      "cars": 2008,
       "level": "원활"
      },
      {
       "h": 15,
-      "occ": 39,
-      "hi": 50,
-      "cars": 1714,
+      "occ": 47,
+      "hi": 55,
+      "cars": 2070,
       "level": "원활"
      },
      {
       "h": 16,
-      "occ": 40,
-      "hi": 48,
-      "cars": 1768,
+      "occ": 46,
+      "hi": 55,
+      "cars": 2033,
       "level": "원활"
      },
      {
       "h": 17,
-      "occ": 36,
-      "hi": 47,
-      "cars": 1580,
+      "occ": 40,
+      "hi": 52,
+      "cars": 1781,
       "level": "원활"
      },
      {
       "h": 18,
-      "occ": 33,
-      "hi": 46,
-      "cars": 1458,
+      "occ": 35,
+      "hi": 49,
+      "cars": 1546,
       "level": "원활"
      },
      {
       "h": 19,
-      "occ": 31,
-      "hi": 42,
-      "cars": 1358,
+      "occ": 32,
+      "hi": 44,
+      "cars": 1402,
       "level": "원활"
      },
      {
       "h": 20,
-      "occ": 24,
+      "occ": 25,
       "hi": 33,
-      "cars": 1062,
+      "cars": 1109,
       "level": "원활"
      },
      {
       "h": 21,
-      "occ": 15,
-      "hi": 22,
-      "cars": 660,
+      "occ": 16,
+      "hi": 21,
+      "cars": 689,
       "level": "원활"
      },
      {
       "h": 22,
-      "occ": 11,
-      "hi": 15,
-      "cars": 476,
+      "occ": 12,
+      "hi": 14,
+      "cars": 523,
       "level": "원활"
      },
      {
       "h": 23,
-      "occ": 10,
-      "hi": 15,
-      "cars": 441,
+      "occ": 11,
+      "hi": 14,
+      "cars": 497,
       "level": "원활"
      }
     ]
@@ -6500,7 +6196,7 @@
      "2027-01-09",
      "2027-03-01"
     ],
-    "moreCount": 1
+    "moreCount": 2
    },
    "reco": {
     "carArrive": "10:00",
@@ -6652,7 +6348,7 @@
      "2027-01-09",
      "2027-03-01"
     ],
-    "moreCount": 1
+    "moreCount": 2
    },
    "reco": {
     "carArrive": "10:00",
@@ -6804,7 +6500,7 @@
      "2027-01-09",
      "2027-03-01"
     ],
-    "moreCount": 1
+    "moreCount": 2
    },
    "reco": {
     "carArrive": "13:00",
