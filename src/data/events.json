@@ -1,155 +1,7 @@
 {
  "source": "올림픽공원 공식 일정안내 (ksponco.or.kr)",
- "fetched_at": "2026-11-30T02:14:30+0000",
+ "fetched_at": "2026-12-01T09:36:18+0000",
  "events": [
-  {
-   "seq": 5146,
-   "title": "2026 ＆TEAM CONCERT TOUR ‘BLAZE THE WAY’ ENCORE in KSPO DOME",
-   "venue": "KSPO DOME",
-   "start_date": "2026-10-03",
-   "end_date": "2026-10-04",
-   "schedule": {
-    "2026-10-03": "18:00",
-    "2026-10-04": "17:00"
-   },
-   "time_text": "2026년 10월 3일(토) 6PM (KST) 2026년 10월 4일(일) 5PM (KST)",
-   "age": "만 9세이상",
-   "runtime": "",
-   "price": "SOUND CHECK석 220,000원 M&G석 253,000원 일반석 165,000원",
-   "host": "주식회사 하이브",
-   "contact": "1544-1555",
-   "poster": "https://www.ksponco.or.kr/olympicpark/attachFiles/eventInfo/202608120932231461.gif",
-   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010200&evtSeq=5146"
-  },
-  {
-   "seq": 5149,
-   "title": "＂IDOL1ST KENTY＂ ASIA TOUR 2026 in SEOUL",
-   "venue": "올림픽홀",
-   "start_date": "2026-10-03",
-   "end_date": "2026-10-04",
-   "schedule": {
-    "2026-10-03": "17:00",
-    "2026-10-04": "16:00"
-   },
-   "time_text": "2026년 10월 3일(토) 오후 5시 2026년 10월 4일(일) 오후 4시",
-   "age": "8세 이상",
-   "runtime": "총 120분",
-   "price": "VIP석 250,000원 R석 154,000원 S석 143,000원 A석 132,000원",
-   "host": "라이브랜드, 예스24",
-   "contact": "1544-6399",
-   "poster": "https://www.ksponco.or.kr/olympicpark/attachFiles/eventInfo/202608121100576351.jpg",
-   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010200&evtSeq=5149"
-  },
-  {
-   "seq": 5147,
-   "title": "2026 AKMU CONCERT [ 소문의 낙원（Paradise of Rumors）]",
-   "venue": "KSPO DOME",
-   "start_date": "2026-10-09",
-   "end_date": "2026-10-11",
-   "schedule": {
-    "2026-10-09": "18:00",
-    "2026-10-10": "17:00",
-    "2026-10-11": "16:00"
-   },
-   "time_text": "2026년 10월 9일(금) 오후 6시(KST) 2026년 10월 10일(토) 오후 5시(KST) 2026년 10월 11일(일) 오후 4시(KST)",
-   "age": "전체관람가(스탠딩석 만 12세 이상)",
-   "runtime": "총 150분",
-   "price": "스탠딩석 176,000원 VIP석 176,000원 R석 165,000원",
-   "host": "주식회사 영감의샘터",
-   "contact": "1544-6399",
-   "poster": "https://www.ksponco.or.kr/olympicpark/attachFiles/eventInfo/202608120936056691.jpg",
-   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010200&evtSeq=5147"
-  },
-  {
-   "seq": 5152,
-   "title": "2026 10CM FAN CONCERT 〈THE MISSING TRACKS〉 사라진 곡들의 행방 ",
-   "venue": "올림픽홀",
-   "start_date": "2026-10-09",
-   "end_date": "2026-10-11",
-   "schedule": {
-    "2026-10-10": "18:00"
-   },
-   "time_text": "2026년 10월 10일(토) 6PM",
-   "age": "8세이상 관람가능",
-   "runtime": "",
-   "price": "지정석 132,000원",
-   "host": "주식회사 노머스",
-   "contact": "1544-1555",
-   "poster": "https://www.ksponco.or.kr/olympicpark/attachFiles/eventInfo/202609070832564071.gif",
-   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010200&evtSeq=5152"
-  },
-  {
-   "seq": 5148,
-   "title": "그랜드 민트 페스티벌 2026",
-   "venue": "KSPO DOME",
-   "start_date": "2026-10-17",
-   "end_date": "2026-10-18",
-   "schedule": {},
-   "time_text": "",
-   "age": "전체관람가",
-   "runtime": "",
-   "price": "1일권 132,000원",
-   "host": "민트페이퍼(Mint Paper), 주식회사 엠피엠지",
-   "contact": "1588-7890",
-   "poster": "https://www.ksponco.or.kr/olympicpark/attachFiles/eventInfo/202608121051009721.jpg",
-   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010200&evtSeq=5148"
-  },
-  {
-   "seq": 5154,
-   "title": "NEXZ 1ST ASIA TOUR 〈SAUCIN’ THE WORLD〉",
-   "venue": "올림픽홀",
-   "start_date": "2026-10-17",
-   "end_date": "2026-10-18",
-   "schedule": {
-    "2026-10-17": "18:00",
-    "2026-10-18": "16:00"
-   },
-   "time_text": "2026년 10월 17일(토) 6PM(KST) 2026년 10월 18일(일) 4PM(KST)",
-   "age": "만 7세이상",
-   "runtime": "",
-   "price": "스탠딩 154,000원 지정석 154,000원",
-   "host": "(주)제이와이피엔터테인먼트",
-   "contact": "1544-1555",
-   "poster": "https://www.ksponco.or.kr/olympicpark/attachFiles/eventInfo/202609161603119251.gif",
-   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010200&evtSeq=5154"
-  },
-  {
-   "seq": 5162,
-   "title": "잔나비 발라드 컬렉션 <10월의 어느 멋진 날에> in 서울",
-   "venue": "KSPO DOME",
-   "start_date": "2026-10-23",
-   "end_date": "2026-10-23",
-   "schedule": {
-    "2026-10-23": "19:30"
-   },
-   "time_text": "2026년 10월 23일(금) 19시30분 (KST)",
-   "age": "7세이상",
-   "runtime": "130분",
-   "price": "f'I'oor(현장수령)석 178,000원 M석 178,000원 J석 169,000원 F석 139,000원",
-   "host": "㈜페포니뮤직",
-   "contact": "02-6953-6290 / motivehero@motivehero.com",
-   "poster": "https://www.ksponco.or.kr/olympicpark/attachFiles/eventInfo/202609221644456001.jpg",
-   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010200&evtSeq=5162"
-  },
-  {
-   "seq": 5153,
-   "title": "2026 소수빈 단독공연 〈늘 그래왔던 것처럼 앞으로도〉",
-   "venue": "올림픽홀",
-   "start_date": "2026-10-24",
-   "end_date": "2026-10-25",
-   "schedule": {
-    "2026-10-24": "18:00",
-    "2026-10-25": "17:00"
-   },
-   "time_text": "2026년 10월 24일(토) 6PM 2026년 10월 25일(일) 5PM",
-   "age": "만 7세이상",
-   "runtime": "",
-   "price": "지정석 132,000원",
-   "host": "주식회사 노머스",
-   "contact": "1544-1555",
-   "poster": "https://www.ksponco.or.kr/olympicpark/attachFiles/eventInfo/202609070836373441.gif",
-   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010200&evtSeq=5153"
-  },
   {
    "seq": 5155,
    "title": "2026 심규선 단독 콘서트［SANCTUARY］",
@@ -170,25 +22,6 @@
    "contact": "1544-1555",
    "poster": "https://www.ksponco.or.kr/olympicpark/attachFiles/eventInfo/202609161608077351.gif",
    "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010200&evtSeq=5155"
-  },
-  {
-   "seq": 5163,
-   "title": "잔나비 2026 ASIA TOUR FINAL <스웨트 앤 스타더스트> in 서울",
-   "venue": "KSPO DOME",
-   "start_date": "2026-10-24",
-   "end_date": "2026-10-25",
-   "schedule": {
-    "2026-10-24": "18:00",
-    "2026-10-25": "17:00"
-   },
-   "time_text": "2026년 10월 24일(토) 18시. 10월 25일(일) 17시 (KST)​",
-   "age": "7세이상",
-   "runtime": "140분",
-   "price": "f'I'oor(현장수령)석 189,000원 M석 189,000원 J석 169,000원 F석 139,000원",
-   "host": "(주)페포니뮤직",
-   "contact": "02-6953-6290 / motivehero@motivehero.com",
-   "poster": "https://www.ksponco.or.kr/olympicpark/attachFiles/eventInfo/202609221649089661.jpg",
-   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010200&evtSeq=5163"
   },
   {
    "seq": 5156,
@@ -506,6 +339,25 @@
    "contact": "02-6004-6618",
    "poster": "https://www.ksponco.or.kr/olympicpark/attachFiles/eventInfo/202610070921498761.gif",
    "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010200&evtSeq=5170"
+  },
+  {
+   "seq": 5188,
+   "title": "최유리 콘서트 2026 : 머무름 ENCORE",
+   "venue": "티켓링크 라이브 아레나",
+   "start_date": "2026-12-12",
+   "end_date": "2026-12-13",
+   "schedule": {
+    "2026-12-12": "18:00",
+    "2026-12-13": "17:00"
+   },
+   "time_text": "토 18시 / 일 17시",
+   "age": "만7세이상",
+   "runtime": "120분",
+   "price": "R석 154,000원 S석 143,000원",
+   "host": "",
+   "contact": "1588-7890 / 1644-3850 (Only English)",
+   "poster": "https://www.ksponco.or.kr/olympicpark/attachFiles/eventInfo/202612011115491161.png",
+   "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010200&evtSeq=5188"
   },
   {
    "seq": 5174,
