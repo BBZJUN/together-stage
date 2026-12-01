@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T02:15:22",
+ "generatedAt": "2026-12-01T08:39:39",
  "source": "official",
  "model": {
   "rows_total": 7803,
@@ -5892,7 +5892,7 @@
      "2027-01-09",
      "2027-03-01"
     ],
-    "moreCount": 3
+    "moreCount": 4
    },
    "reco": {
     "carArrive": "10:00",
@@ -6044,7 +6044,7 @@
      "2027-01-09",
      "2027-03-01"
     ],
-    "moreCount": 3
+    "moreCount": 4
    },
    "reco": {
     "carArrive": "10:00",
@@ -6196,7 +6196,7 @@
      "2027-01-09",
      "2027-03-01"
     ],
-    "moreCount": 3
+    "moreCount": 4
    },
    "reco": {
     "carArrive": "13:00",
@@ -6315,6 +6315,158 @@
       "occ": 8,
       "hi": 10,
       "cars": 368,
+      "level": "원활"
+     }
+    ]
+   }
+  },
+  {
+   "id": "e5181-0115",
+   "title": "TAEYEON CONCERT - F.L.Y. in Seoul",
+   "venue": "KSPO DOME",
+   "date": "2027-01-15",
+   "start": "19:00",
+   "runtime": 150,
+   "genre": "대중음악",
+   "audience": "mz",
+   "capacity": 15000,
+   "weather": {
+    "temp": -1.9,
+    "sky": null,
+    "precip": false,
+    "source": "평년값"
+   },
+   "official": {
+    "url": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoView.es?mid=a20301010200&evtSeq=5181",
+    "poster": "https://www.ksponco.or.kr/olympicpark/attachFiles/eventInfo/202611191704083001.jpg",
+    "age": "7세 이상",
+    "price": "일반석165,000원 시야제한석165,000원",
+    "host": "SM ENTERTAINMENT, DREAM MAKER ENTERTAINMENT LIMITED",
+    "contact": "멜론티켓 고객센터 1899-0042",
+    "time_text": "금 오후 7시 / 토, 일 오후 5시",
+    "runDates": [
+     "2027-01-15",
+     "2027-01-17"
+    ],
+    "moreCount": 0
+   },
+   "reco": {
+    "carArrive": "18:00",
+    "fullAt": null,
+    "busyDay": false
+   },
+   "forecast": {
+    "hours": [
+     {
+      "h": 8,
+      "occ": 27,
+      "hi": 38,
+      "cars": 1172,
+      "level": "원활"
+     },
+     {
+      "h": 9,
+      "occ": 32,
+      "hi": 44,
+      "cars": 1429,
+      "level": "원활"
+     },
+     {
+      "h": 10,
+      "occ": 35,
+      "hi": 46,
+      "cars": 1556,
+      "level": "원활"
+     },
+     {
+      "h": 11,
+      "occ": 33,
+      "hi": 47,
+      "cars": 1452,
+      "level": "원활"
+     },
+     {
+      "h": 12,
+      "occ": 32,
+      "hi": 47,
+      "cars": 1400,
+      "level": "원활"
+     },
+     {
+      "h": 13,
+      "occ": 34,
+      "hi": 49,
+      "cars": 1502,
+      "level": "원활"
+     },
+     {
+      "h": 14,
+      "occ": 36,
+      "hi": 49,
+      "cars": 1567,
+      "level": "원활"
+     },
+     {
+      "h": 15,
+      "occ": 36,
+      "hi": 49,
+      "cars": 1588,
+      "level": "원활"
+     },
+     {
+      "h": 16,
+      "occ": 40,
+      "hi": 51,
+      "cars": 1738,
+      "level": "원활"
+     },
+     {
+      "h": 17,
+      "occ": 46,
+      "hi": 56,
+      "cars": 2042,
+      "level": "원활"
+     },
+     {
+      "h": 18,
+      "occ": 46,
+      "hi": 56,
+      "cars": 2011,
+      "level": "원활"
+     },
+     {
+      "h": 19,
+      "occ": 48,
+      "hi": 55,
+      "cars": 2126,
+      "level": "원활"
+     },
+     {
+      "h": 20,
+      "occ": 43,
+      "hi": 51,
+      "cars": 1889,
+      "level": "원활"
+     },
+     {
+      "h": 21,
+      "occ": 33,
+      "hi": 47,
+      "cars": 1431,
+      "level": "원활"
+     },
+     {
+      "h": 22,
+      "occ": 20,
+      "hi": 28,
+      "cars": 882,
+      "level": "원활"
+     },
+     {
+      "h": 23,
+      "occ": 11,
+      "hi": 19,
+      "cars": 500,
       "level": "원활"
      }
     ]
