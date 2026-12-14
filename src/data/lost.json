@@ -1,6 +1,6 @@
 {
  "source": "official",
- "fetched_at": "2026-12-13T08:55:14",
+ "fetched_at": "2026-12-14T09:11:21",
  "center": {
   "name": "올림픽공원 고객안내",
   "place": "물건을 주운 시설의 안내데스크에 보관",
@@ -11,6 +11,15 @@
   "url": "https://www.ksponco.or.kr/menu.es?mid=a10310000000"
  },
  "notices": [
+  {
+   "no": 86105,
+   "title": "올림픽수영장 12월 3주차 유실물 습득공고",
+   "date": "2026-12-14",
+   "url": "https://www.ksponco.or.kr/board.es?mid=a10310000000&bid=0094&act=view&list_no=86105",
+   "items": [],
+   "lines": [],
+   "summary": "올림픽수영장 12월 3주차 유실물 습득공고"
+  },
   {
    "no": 86018,
    "title": "올림픽수영장 12월 2주차 유실물 습득공고",
